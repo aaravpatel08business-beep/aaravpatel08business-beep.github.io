@@ -1,120 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pinpoint Local | Google Business Profile fix-ups</title>
-<meta name="description" content="We fix local businesses' Google Business Profiles near Bloomingdale, IL: hours, description, categories, photos, posts and review replies. $75 one-time.">
+<title>Pinpoint Local | Google Business Profile fix-ups near Bloomingdale, IL</title>
+<meta name="description" content="Pinpoint Local fixes Google Business Profiles for small businesses near Bloomingdale, IL. $75 one time, paid after it's done. Free listing check.">
+<meta name="theme-color" content="#06120D">
+<meta property="og:title" content="Pinpoint Local: your Google listing, fixed in a day">
+<meta property="og:description" content="$75 one time, paid after it's done. Free listing check for small businesses near Bloomingdale, IL.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2306120D'/><path d='M32 10c-10 0-18 8-18 18 0 13 18 27 18 27s18-14 18-27c0-10-8-18-18-18z' fill='%23C6EE3A'/><text x='32' y='35' text-anchor='middle' font-family='Arial' font-weight='900' font-size='18' fill='%2306120D'>P</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#103a3e;--panel:#164a4f;--text:#eaf4f3;--mute:#a9cbc8;--paper:#f6efe6;--ink:#1a2b2c;--ink2:#56686a;--warm:#ff9f5a;--link:#b4561a}
-  *{box-sizing:border-box}
-  body{margin:0;font:17px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
-  a{color:var(--link)}
-  a:focus-visible,button:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-  header{background:var(--bg);color:var(--text)}
-  nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:12px;flex-wrap:wrap}
-  .brand{font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
-  .pin{width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--warm);display:inline-block}
-  nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:15px}
-  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 70px}
-  h1{font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 18px;font-weight:800}
-  .lede{font-size:19px;color:#cfe3e1;max-width:34em;margin:0 0 26px}
-  .cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;background:var(--warm);color:#1a1206;font-weight:800;text-decoration:none}
-  .card{background:var(--panel);border-radius:22px;padding:22px}
-  .card .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #24626a;font-size:15px}
-  .card .row:first-of-type{border-top:none}
-  .bad{color:#ffb38a}.good{color:#8ee6bd}
-  .card h3{margin:0 0 6px;font-size:15px;color:var(--mute);font-weight:600}
-  section{padding:64px 0}
-  h2{font-size:32px;letter-spacing:-.02em;margin:0 0 10px}
-  .sub{color:var(--ink2);max-width:40em;margin:0 0 30px}
-  .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .box{background:#fff;border-radius:18px;padding:22px;border:1px solid #e6dccd}
-  .box h3{margin:0 0 6px;font-size:18px}
-  .box p{margin:0;color:var(--ink2);font-size:15.5px}
-  .price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-  .price .box .amt{font-size:42px;font-weight:800;letter-spacing:-.03em}
-  .price ul{padding-left:20px;margin:10px 0 0;color:var(--ink2);font-size:15.5px}
-  .dark{background:var(--bg);color:var(--text)}
-  .dark .sub{color:#cfe3e1}
-  footer{background:#0c2e31;color:var(--mute);font-size:14px;padding:30px 0}
-  footer a{color:var(--text)}
-  @media (max-width:760px){.hero,.grid3,.price{grid-template-columns:1fr}.hero{padding-bottom:50px}}
+body{margin:0;background:#06120D}
+::selection{background:#C6EE3A;color:#06120D}
+a{color:#C6EE3A}a:hover{color:#F2F5E9}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #C6EE3A;outline-offset:3px}
+@keyframes slideL{to{transform:translateX(-50%)}}
+@keyframes slideR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes sweep{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
+@keyframes dash{to{stroke-dashoffset:0}}
+.r1{animation:rise .9s cubic-bezier(.16,1,.3,1) both}.r2{animation:rise .9s .12s cubic-bezier(.16,1,.3,1) both}.r3{animation:rise .9s .24s cubic-bezier(.16,1,.3,1) both}
+.mq{display:flex;width:max-content;animation:slideL 38s linear infinite}.mq.rev{animation:slideR 44s linear infinite}
+.mqwrap:hover .mq{animation-play-state:paused}
+.row{transition:background .5s,border-color .5s}.row.ok{background:#12301F;border-color:#C6EE3A}.row.bad{background:#2A1410;border-color:#6B2A1C}
+.val{transition:color .4s}.ok .val{color:#C6EE3A}.bad .val{color:#FF8A6B}
+.chk{transition:transform .25s cubic-bezier(.16,1,.3,1),background .25s,color .25s,border-color .25s;cursor:pointer}
+.chk:hover{transform:translateY(-3px)}.chk:active{transform:scale(.97)}.chk.on{background:#C6EE3A;color:#06120D;border-color:#C6EE3A}.chk.off{background:transparent;color:#F2F5E9;border-color:#2C4A3A}
+.big{transition:transform .3s cubic-bezier(.16,1,.3,1),background .3s,color .3s}.big:hover{transform:scale(1.04) rotate(-1deg);background:#F2F5E9;color:#06120D}
+.card{transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s}.card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.sw{transition:background .3s}.knob{transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.nav a{color:#F2F5E9;text-decoration:none}.nav a:hover{color:#C6EE3A}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth}
+input::placeholder{color:#7F9486}
+#addsw[aria-checked=true] .sw{background:#C6EE3A!important}#addsw[aria-checked=true] .knob{transform:translateX(28px)!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <nav>
-      <div class="brand"><span class="pin" aria-hidden="true"></span>Pinpoint Local</div>
-      <div style="display:flex;gap:18px;flex-wrap:wrap"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
-    </nav>
-    <div class="hero">
-      <div>
-        <h1>Your Google listing, fixed in a day.</h1>
-        <p class="lede">When people search for a plumber, salon or auto shop near Bloomingdale, your Google Business Profile is the first thing they see. We fix the hours, description, categories, photos and unanswered reviews, so it looks as good as your work.</p>
-        <a class="cta" href="#contact">Get a free listing check</a>
-      </div>
-      <div class="card" aria-label="Example listing check">
-        <h3>Example listing check</h3>
-        <div class="row"><span>Reviews without a reply</span><span class="bad">14</span></div>
-        <div class="row"><span>Sunday hours</span><span class="bad">Missing</span></div>
-        <div class="row"><span>Business description</span><span class="bad">Empty</span></div>
-        <div class="row"><span>Photos in the last year</span><span class="bad">0</span></div>
-        <div class="row"><span>After the fix-up</span><span class="good">All done</span></div>
-      </div>
-    </div>
-  </div>
-</header>
-
 <main>
-<section id="how">
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">You keep running your business. We handle the listing.</p>
-    <div class="grid3">
-      <div class="box"><h3>We check your listing</h3><p>We look at your Google profile and send you exactly what's missing or out of date, free.</p></div>
-      <div class="box"><h3>You add us as a manager</h3><p>In your Google Business Profile settings, you add our email as a Manager. You stay the owner and can remove us anytime.</p></div>
-      <div class="box"><h3>We fix everything</h3><p>Hours, description, categories, photos you send us, a few posts, common questions, and polite replies to past reviews.</p></div>
-    </div>
-  </div>
+<div style="font-family: 'Instrument Sans', sans-serif; color: #F2F5E9; background: #06120D; font-size: 18px; line-height: 1.5; overflow-x: hidden">
+<section id="hero" style="position: relative; padding: 0 5vw clamp(48px, 7vw, 96px); background: radial-gradient(520px circle at var(--gx, 70%) var(--gy, 30%), #17402B 0%, #06120D 70%)">
+<header style="padding: 18px 0 clamp(24px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="position: relative; width: 14px; height: 14px; display: inline-block"><span style="position: absolute; inset: 0; border-radius: 50%; background: #C6EE3A; animation: ping 1.8s ease-out infinite"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: #C6EE3A"></span></span>
+<span style="font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em">Pinpoint Local</span>
+</div>
+<nav class="nav" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 600">
+<a href="#check" style="padding: 12px 0">Check yours</a>
+<a href="#how" style="padding: 12px 0">How it works</a>
+<a href="#price" style="padding: 12px 0">Pricing</a>
+</nav>
+</header>
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 56px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0">
+<div class="r1" style="height: 1.3em; overflow: hidden; font-family: 'Unbounded', sans-serif; font-weight: 500; font-size: clamp(18px, 2.2vw, 26px); color: #FF8A6B">
+<div style="transition: transform .7s cubic-bezier(.16,1,.3,1); transform: translateY(0)" id="words">
+<div style="height: 1.3em; text-decoration: line-through">Sunday hours: missing</div>
+<div style="height: 1.3em; text-decoration: line-through">Description: empty</div>
+<div style="height: 1.3em; text-decoration: line-through">14 reviews, zero replies</div>
+<div style="height: 1.3em; text-decoration: line-through">No photos this year</div>
+</div>
+</div>
+<h1 class="r2" style="margin: 14px 0 0; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(44px, 8vw, 96px); line-height: 0.96; letter-spacing: -0.04em; text-wrap: balance">Your Google listing, <span style="color: #C6EE3A">fixed in a day.</span></h1>
+<p class="r3" style="margin: 26px 0 0; font-size: 21px; max-width: 34em; color: #C8D3C4">Customers near Bloomingdale see your Google Business Profile before they ever see your shop. We fix the hours, description, categories, photos and unanswered reviews, so it looks as good as your work.</p>
+<div class="r3" style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 16px 26px; align-items: center">
+<a class="big" href="#check" style="display: inline-block; background: #C6EE3A; color: #06120D; font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 17px; text-decoration: none; padding: 20px 28px; border-radius: 999px">Check my listing free</a>
+<span style="font-weight: 600">$75 one time. You pay after it's done.</span>
+</div>
+</div>
+<div class="r2" style="flex: 1 1 380px; max-width: 480px">
+<div class="card" style="background: #0C1F16; border: 1px solid #2C4A3A; border-radius: 28px; padding: 26px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45); position: relative; overflow: hidden">
+<div style="position: absolute; top: 0; bottom: 0; width: 34%; background: linear-gradient(90deg, transparent, rgba(198, 238, 58, 0.09), transparent); animation: sweep 3.6s linear infinite"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<div style="font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 20px">Example Barbershop</div>
+<div style="font-size: 14px; color: #9DB0A2">Live demo</div>
+</div>
+<div style="margin: 18px 0 8px; display: flex; justify-content: space-between; font-weight: 600; font-size: 15px"><span>Listing repair</span><span id="health" style="color: #C6EE3A">0 of 4 fixed</span></div>
+<div style="height: 12px; border-radius: 999px; background: #1B3326; overflow: hidden"><div style="height: 100%; border-radius: 999px; background: #C6EE3A; transition: width .8s cubic-bezier(.16,1,.3,1); width: 0%" id="bar"></div></div>
+<div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<div class="row bad" data-bad="Missing" data-good="10 to 4" style="display: flex; justify-content: space-between; gap: 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid"><span style="font-weight: 600">Sunday hours</span><span class="val" style="font-weight: 700; text-align: right">Missing</span></div>
+<div class="row bad" data-bad="Empty" data-good="Written" style="display: flex; justify-content: space-between; gap: 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid"><span style="font-weight: 600">Description</span><span class="val" style="font-weight: 700; text-align: right">Empty</span></div>
+<div class="row bad" data-bad="14" data-good="All answered" style="display: flex; justify-content: space-between; gap: 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid"><span style="font-weight: 600">Reviews without a reply</span><span class="val" style="font-weight: 700; text-align: right">14</span></div>
+<div class="row bad" data-bad="0" data-good="8 added" style="display: flex; justify-content: space-between; gap: 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid"><span style="font-weight: 600">Photos this year</span><span class="val" style="font-weight: 700; text-align: right">0</span></div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
-<section id="pricing" class="dark">
-  <div class="wrap">
-    <h2>Simple pricing</h2>
-    <p class="sub">No contracts. You pay for the fix-up after it's done.</p>
-    <div class="price">
-      <div class="box" style="color:var(--ink)"><h3>Listing fix-up</h3><div class="amt">$75</div><div style="color:var(--ink2)">one time</div>
-        <ul><li>Hours, description and categories</li><li>Photo upload and posts</li><li>Questions &amp; answers</li><li>Replies to unanswered reviews</li></ul></div>
-      <div class="box" style="color:var(--ink)"><h3>Review replies</h3><div class="amt">$30</div><div style="color:var(--ink2)">per month, cancel anytime</div>
-        <ul><li>A thoughtful reply to every new Google review</li><li>Usually within one business day</li><li>Only with your written OK</li></ul></div>
-    </div>
-  </div>
+<div class="mqwrap" aria-hidden="true" style="border-top: 1px solid #1B3326; border-bottom: 1px solid #1B3326; padding: 18px 0; overflow: hidden; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(40px, 7vw, 92px); line-height: 1.05; letter-spacing: -0.03em; white-space: nowrap">
+<div class="mq"><span style="padding-right: .6em">Bloomingdale <span style="color: #C6EE3A">/</span> Roselle <span style="color: #C6EE3A">/</span> Itasca <span style="color: #C6EE3A">/</span> Carol Stream <span style="color: #C6EE3A">/</span></span><span style="padding-right: .6em">Bloomingdale <span style="color: #C6EE3A">/</span> Roselle <span style="color: #C6EE3A">/</span> Itasca <span style="color: #C6EE3A">/</span> Carol Stream <span style="color: #C6EE3A">/</span></span></div>
+<div class="mq rev" style="color: transparent; -webkit-text-stroke: 1.5px #3E6350"><span style="padding-right: .6em">Hours / Description / Categories / Photos / Posts / Questions / Reviews /</span><span style="padding-right: .6em">Hours / Description / Categories / Photos / Posts / Questions / Reviews /</span></div>
+</div>
+<section id="check" style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) 5vw">
+<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.035em; max-width: 14em">Tap what sounds like your listing.</h2>
+<p style="margin: 16px 0 30px; color: #C8D3C4; max-width: 34em; font-size: 20px">Twenty seconds. No sign-up. Whatever you tap goes into your free check request.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">My hours might be wrong</button>
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">No holiday hours set</button>
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">Reviews nobody replied to</button>
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">Barely any photos</button>
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">No real description</button>
+<button type="button" class="chk off" aria-pressed="false" style="font: inherit; font-weight: 600; font-size: 19px; padding: 18px 24px; border-radius: 999px; border: 2px solid; min-height: 56px; text-align: left">Not sure what my listing says</button>
+</div>
+<div style="margin-top: 36px; border-radius: 28px; background: #0C1F16; border: 1px solid #2C4A3A; padding: clamp(22px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center">
+<div style="font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(72px, 11vw, 128px); line-height: 0.85; color: #C6EE3A; min-width: 1.2em" id="count" aria-live="polite">0</div>
+<div style="flex: 1 1 320px">
+<div style="font-weight: 700; font-size: 24px" id="result">Tap any that sound familiar.</div>
+<label for="biz" style="display: block; margin: 16px 0 8px; font-weight: 600; color: #C8D3C4">Your business name and town</label>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<input id="biz" type="text" autocomplete="organization" placeholder="Example: Rossi Barbers, Roselle" style="flex: 1 1 260px; min-width: 0; font: inherit; color: #F2F5E9; background: #06120D; border: 2px solid #2C4A3A; border-radius: 14px; padding: 16px 18px">
+<a class="big" id="mail" href="mailto:aaravpatel08.business@gmail.com?subject=Free%20listing%20check" style="display: inline-block; background: #C6EE3A; color: #06120D; font-weight: 700; text-decoration: none; padding: 17px 24px; border-radius: 14px">Email my free check</a>
+</div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #9DB0A2">Opens your email app with the request filled in. We reply with a one-page list of what we'd fix.</p>
+</div>
+</div>
 </section>
-
-<section id="contact">
-  <div class="wrap">
-    <h2>Get a free listing check</h2>
-    <p class="sub">Email us your business name and town, and we'll reply with what we'd fix.</p>
-    <p style="font-size:20px;font-weight:700"><a href="mailto:aaravpatel08.business@gmail.com">aaravpatel08.business@gmail.com</a></p>
-    <p style="color:var(--ink2);font-size:15px">We are an independent local service. We are not Google and can't promise rankings or results.</p>
-  </div>
+<section id="how" style="background: #C6EE3A; color: #06120D; padding: clamp(56px, 8vw, 104px) 5vw">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 style="margin: 0 0 44px; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.035em; max-width: 15em">You keep working. We handle the listing.</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 20px">
+<li class="card" style="flex: 1 1 280px; background: #06120D; color: #F2F5E9; border-radius: 28px; padding: 32px"><div style="font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: 72px; line-height: 1; color: #C6EE3A">1</div><h3 style="margin: 16px 0 8px; font-size: 25px; font-weight: 700">We check your listing</h3><p style="margin: 0; color: #C8D3C4">You get exactly what's missing or out of date. Free.</p></li>
+<li class="card" style="flex: 1 1 280px; background: #06120D; color: #F2F5E9; border-radius: 28px; padding: 32px; margin-top: clamp(0px, 3vw, 40px)"><div style="font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: 72px; line-height: 1; color: #C6EE3A">2</div><h3 style="margin: 16px 0 8px; font-size: 25px; font-weight: 700">You add us as a manager</h3><p style="margin: 0; color: #C8D3C4">You stay the owner of your profile and can remove us anytime.</p></li>
+<li class="card" style="flex: 1 1 280px; background: #06120D; color: #F2F5E9; border-radius: 28px; padding: 32px; margin-top: clamp(0px, 6vw, 80px)"><div style="font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: 72px; line-height: 1; color: #C6EE3A">3</div><h3 style="margin: 16px 0 8px; font-size: 25px; font-weight: 700">We fix everything</h3><p style="margin: 0; color: #C8D3C4">Usually within a day. Then you pay.</p></li>
+</ol>
+</div>
 </section>
-
-<section id="privacy" style="padding-top:20px">
-  <div class="wrap">
-    <h2 style="font-size:24px">Privacy policy</h2>
-    <p class="sub" style="font-size:15.5px;margin-bottom:12px">Pinpoint Local uses Google's Business Profile tools only to manage the profiles of businesses that have added us as a manager and asked us to. We use that access only to update the listing information and reply to reviews as agreed with the business owner. We don't sell or share business or customer data, and we don't use it for anything else. Business owners can remove our access at any time in their Google Business Profile settings, and can email us to have any information we hold deleted.</p>
-  </div>
+<section id="price" style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) 5vw; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="flex: 1 1 380px">
+<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.035em">One price. No contract.</h2>
+<p style="margin: 18px 0 26px; color: #C8D3C4; font-size: 20px; max-width: 28em">Hours, description, categories, photos, posts, questions and replies to old reviews. All of it.</p>
+<button type="button" role="switch" aria-checked="false" id="addsw" style="font: inherit; color: #F2F5E9; background: none; border: none; padding: 8px 0; display: flex; align-items: center; gap: 16px; cursor: pointer; text-align: left; min-height: 48px">
+<span class="sw" style="flex: 0 0 64px; height: 36px; border-radius: 999px; background: #2C4A3A; padding: 4px; box-sizing: border-box; display: block"><span class="knob" style="display: block; width: 28px; height: 28px; border-radius: 50%; background: #F2F5E9; transform: translateX(0)"></span></span>
+<span style="font-weight: 600; font-size: 19px">Add review replies: a thoughtful reply to every new Google review, only with your written OK</span>
+</button>
+</div>
+<div class="card" style="flex: 1 1 340px; background: #F2F5E9; color: #06120D; border-radius: 36px; padding: clamp(28px, 4vw, 48px)">
+<div style="font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(88px, 13vw, 150px); line-height: 0.9; letter-spacing: -0.05em">$75</div>
+<div style="font-weight: 700; font-size: 22px; margin-top: 10px">one time, paid after it's done</div>
+<div style="overflow: hidden; transition: max-height .5s cubic-bezier(.16,1,.3,1), opacity .4s; max-height: 0; opacity: 0" id="addon">
+<div style="margin-top: 20px; padding-top: 20px; border-top: 2px solid #06120D; font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 34px">+ $30 <span style="font-family: 'Instrument Sans', sans-serif; font-weight: 600; font-size: 19px">a month, cancel anytime</span></div>
+</div>
+<a class="big" href="#check" style="display: inline-block; margin-top: 26px; background: #06120D; color: #C6EE3A; font-weight: 700; text-decoration: none; padding: 18px 26px; border-radius: 999px">Start with a free check</a>
+</div>
 </section>
-</main>
-
-<footer>
-  <div class="wrap">Pinpoint Local · Serving Bloomingdale, Roselle, Itasca, Carol Stream and nearby · <a href="mailto:aaravpatel08.business@gmail.com">aaravpatel08.business@gmail.com</a></div>
+<footer style="border-top: 1px solid #1B3326; padding: 34px 5vw 50px; font-size: 15px; color: #9DB0A2">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 700; font-size: 17px; color: #F2F5E9">We are an independent local service. We are not Google and can't promise rankings or results.</p>
+<p style="margin: 0; max-width: 85ch"><strong style="color: #F2F5E9">Privacy policy.</strong> Pinpoint Local uses Google's Business Profile tools only to manage the profiles of businesses that have added us as a manager and asked us to. We use that access only to update the listing information and reply to reviews as agreed with the business owner. We don't sell or share business or customer data, and we don't use it for anything else. Business owners can remove our access at any time in their Google Business Profile settings, and can email us to have any information we hold deleted.</p>
+<p style="margin: 0">Pinpoint Local, serving Bloomingdale, Roselle, Itasca, Carol Stream and nearby. <a href="mailto:aaravpatel08.business@gmail.com">aaravpatel08.business@gmail.com</a></p>
+</div>
 </footer>
+</div>
+</main>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var rows=[].slice.call(document.querySelectorAll('.row')),bar=document.getElementById('bar'),health=document.getElementById('health'),words=document.getElementById('words'),tick=0;
+function paint(step){rows.forEach(function(r,i){var ok=i<step;r.className='row '+(ok?'ok':'bad');r.querySelector('.val').textContent=ok?r.dataset.good:r.dataset.bad;});bar.style.width=(step/4*100)+'%';health.textContent=step+' of 4 fixed';}
+if(reduce){paint(4);}else{setInterval(function(){tick++;paint(Math.min(tick%7,4));words.style.transform='translateY(-'+((tick%4)*1.3)+'em)';},1300);}
+var hero=document.getElementById('hero');
+hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--gx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');hero.style.setProperty('--gy',((e.clientY-r.top)/r.height*100).toFixed(1)+'%');});
+var chks=[].slice.call(document.querySelectorAll('.chk')),count=document.getElementById('count'),result=document.getElementById('result'),biz=document.getElementById('biz'),mail=document.getElementById('mail');
+function update(){var picked=chks.filter(function(c){return c.getAttribute('aria-pressed')==='true';}).map(function(c){return c.textContent;});var n=picked.length,b=biz.value.trim();
+count.textContent=n;result.textContent=n===0?'Tap any that sound familiar.':(n===1?'1 thing we would fix.':n+' things we would fix.')+' All covered by the $75 fix-up.';
+var body='Business: '+(b||'(name and town)')+'\n\n'+(n?'What sounds like my listing:\n- '+picked.join('\n- '):'Please check my Google listing.');
+mail.href='mailto:aaravpatel08.business@gmail.com?subject='+encodeURIComponent('Free listing check'+(b?': '+b:''))+'&body='+encodeURIComponent(body);}
+chks.forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);c.className='chk '+(on?'on':'off');update();});});
+biz.addEventListener('input',update);update();
+var sw=document.getElementById('addsw'),addon=document.getElementById('addon');
+sw.addEventListener('click',function(){var on=sw.getAttribute('aria-checked')!=='true';sw.setAttribute('aria-checked',on);addon.style.maxHeight=on?'120px':'0';addon.style.opacity=on?'1':'0';});
+})();
+</script>
 </body>
 </html>
