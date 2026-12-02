@@ -67,7 +67,7 @@ input::placeholder{color:#7F9486}
 </div>
 </div>
 <h1 class="r2" style="margin: 14px 0 0; font-family: 'Unbounded', sans-serif; font-weight: 900; font-size: clamp(44px, 8vw, 96px); line-height: 0.96; letter-spacing: -0.04em; text-wrap: balance">Your Google listing, <span style="color: #C6EE3A">fixed in a day.</span></h1>
-<p class="r3" style="margin: 26px 0 0; font-size: 21px; max-width: 34em; color: #C8D3C4">Customers near Bloomingdale see your Google Business Profile before they ever see your shop. We fix the hours, description, categories, photos and unanswered reviews, so it looks as good as your work.</p>
+<p class="r3" style="margin: 26px 0 0; font-size: 21px; max-width: 34em; color: #C8D3C4">Customers across DuPage County see your Google Business Profile before they ever see your shop. We fix the hours, description, categories, photos and unanswered reviews, so it looks as good as your work.</p>
 <div class="r3" style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 16px 26px; align-items: center">
 <a class="big" href="#check" style="display: inline-block; background: #C6EE3A; color: #06120D; font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 17px; text-decoration: none; padding: 20px 28px; border-radius: 999px">Check my listing free</a>
 <span style="font-weight: 600">$75 one time. You pay after it's done.</span>
@@ -152,7 +152,7 @@ input::placeholder{color:#7F9486}
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-weight: 700; font-size: 17px; color: #F2F5E9">We are an independent local service. We are not Google and can't promise rankings or results.</p>
 <p style="margin: 0; max-width: 85ch"><strong style="color: #F2F5E9">Privacy policy.</strong> Pinpoint Local uses Google's Business Profile tools only to manage the profiles of businesses that have added us as a manager and asked us to. We use that access only to update the listing information and reply to reviews as agreed with the business owner. We don't sell or share business or customer data, and we don't use it for anything else. Business owners can remove our access at any time in their Google Business Profile settings, and can email us to have any information we hold deleted.</p>
-<p style="margin: 0">Pinpoint Local, serving Bloomingdale, Roselle, Itasca, Carol Stream and nearby. <a href="mailto:aaravpatel08.business@gmail.com">aaravpatel08.business@gmail.com</a></p>
+<p style="margin: 0">Pinpoint Local, serving all of DuPage County. <a href="mailto:aaravpatel08.business@gmail.com">aaravpatel08.business@gmail.com</a></p>
 </div>
 </footer>
 </div>
@@ -167,7 +167,7 @@ var hero=document.getElementById('hero');
 hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--gx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');hero.style.setProperty('--gy',((e.clientY-r.top)/r.height*100).toFixed(1)+'%');});
 var chks=[].slice.call(document.querySelectorAll('.chk')),count=document.getElementById('count'),result=document.getElementById('result'),biz=document.getElementById('biz'),mail=document.getElementById('mail');
 function update(){var picked=chks.filter(function(c){return c.getAttribute('aria-pressed')==='true';}).map(function(c){return c.textContent;});var n=picked.length,b=biz.value.trim();
-count.textContent=n;result.textContent=n===0?'Tap any that sound familiar.':(n===1?'1 thing we would fix.':n+' things we would fix.')+' All covered by the $75 fix-up.';
+count.textContent=n;result.textContent=n===0?'Tap any that sound familiar.':(n===1?'1 thing we would fix.':n+' things we would fix.')+' My first 3 local clients get the fix-up free.';
 var body='Business: '+(b||'(name and town)')+'\n\n'+(n?'What sounds like my listing:\n- '+picked.join('\n- '):'Please check my Google listing.');
 mail.href='mailto:aaravpatel08.business@gmail.com?subject='+encodeURIComponent('Free listing check'+(b?': '+b:''))+'&body='+encodeURIComponent(body);}
 chks.forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);c.className='chk '+(on?'on':'off');update();});});
