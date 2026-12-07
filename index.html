@@ -26,7 +26,7 @@ body{margin:0;color:var(--paper);font:400 1.125rem/1.5 Instrument,system-ui,sans
 h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:1;margin:0;text-wrap:balance}
 h2{font-size:clamp(2rem,4.6vw,3.75rem)}p{margin:0}
 a{color:inherit}:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
-#gl{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:0;display:block}
+#gl{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100lvh;z-index:0;display:block}
 main,.foot{position:relative;z-index:1}.wrap{max-width:var(--max);margin:0 auto}
 .btn{display:inline-flex;align-items:center;gap:.6em;font:700 1rem/1 Unbounded,sans-serif;letter-spacing:-.01em;padding:1.25em 1.6em;border:2px solid var(--lime);background:var(--lime);color:var(--stage);text-decoration:none;cursor:pointer;border-radius:999px;transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s}
 .btn:hover{transform:translateY(-3px) rotate(-1deg);background:var(--paper);border-color:var(--paper)}.btn:active{transform:scale(.97)}
@@ -52,7 +52,8 @@ html:not(.loading) .loader{clip-path:inset(0 0 100% 0);visibility:hidden}html:no
 .nav nav{display:flex;gap:2rem;font-weight:600}
 .nav nav a{text-decoration:none;padding:.5em 0;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 2px no-repeat;transition:background-size .4s var(--ease),color .3s}
 .nav nav a:hover{background-size:100% 2px;color:var(--lime)}
-.nav .btn{padding:.9em 1.2em;font-size:.82rem}
+.nav .btn{padding:.9em 1.2em;font-size:.82rem;white-space:nowrap}
+@media (max-width:400px){.nav .mk{font-size:.95rem}.nav .btn{font-size:.76rem;padding:.9em 1em}}
 @media (max-width:860px){.nav nav{display:none}}
 </style>
 <div class="loader" aria-hidden="true"><b id="lw"></b><span id="lc">0</span></div>
@@ -64,9 +65,9 @@ html:not(.loading) .loader{clip-path:inset(0 0 100% 0);visibility:hidden}html:no
 
 <main>
 <style>
-.hero{position:relative;height:100svh;min-height:640px;padding:0 var(--pad)}
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;padding:0 var(--pad)}
 html.nogl .hero{background:radial-gradient(60% 60% at 70% 45%,#17402B,var(--stage))}
-#dragzone{position:absolute;left:54%;right:4%;top:14%;bottom:12%;cursor:grab;touch-action:pan-y}html.grabbing,html.grabbing #dragzone{cursor:grabbing}
+#dragzone{position:absolute;left:56%;right:4%;top:14%;bottom:12%;cursor:grab;touch-action:pan-y}html.grabbing,html.grabbing #dragzone{cursor:grabbing}
 .hero .in{position:relative;height:100%;max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;justify-content:center;pointer-events:none}
 .hero .in>*{pointer-events:auto}
 .hero h1{font-size:clamp(2.3rem,5.4vw,5rem);max-width:10.5em;line-height:.98}
@@ -82,11 +83,14 @@ html.js.loading .hero .lede,html.js.loading .hero .cta,html.js.loading .hero .ta
 .ping::before{animation:ping 1.8s ease-out infinite}@keyframes ping{to{transform:scale(3.2);opacity:0}}
 .hero .hint{position:absolute;right:0;bottom:clamp(20px,4vh,40px);font-size:.95rem;color:var(--soft)}
 html.nogl .hint,html:not(.js) .hint{display:none}
-@media (max-width:900px){
+@media (min-width:901px),(min-aspect-ratio:13/10){.hero h1{max-width:min(10.5em,54%)}.hero .lede{max-width:min(30em,46%)}.hero .cta{max-width:52%}}
+@media (max-width:900px) and (max-aspect-ratio:13/10),(max-aspect-ratio:9/10){
   .hero .in{justify-content:space-between;padding:5.2rem 0 4.4rem}
   .hero h1{font-size:clamp(2rem,8.6vw,3.4rem)}
   .hero .lede{font-size:1.05rem;margin-top:0;text-shadow:0 2px 18px var(--stage),0 0 4px var(--stage)}.hero .cta{margin-top:1rem}
-  #dragzone{left:20%;right:20%;top:34%;bottom:38%}.hero .hint{display:none}
+  #dragzone{left:18%;right:18%;top:30%;bottom:36%}.hero .hint{display:none}
+  .hero .tag{font-size:1rem}
+  @media (max-height:700px){.hero h1{font-size:clamp(1.8rem,7.6vw,3rem)}.hero .lede{font-size:.98rem}.hero .cta .btn{padding:1em 1.3em;font-size:.9rem}.hero .cta .btn.line{display:none}}
 }
 </style>
 <section class="hero" id="top">
@@ -104,7 +108,7 @@ html.nogl .hint,html:not(.js) .hint{display:none}
 
 <style>
 .say{padding:0 var(--pad)}
-.say .st{max-width:var(--max);margin:0 auto;min-height:92svh;display:flex;flex-direction:column;justify-content:center}
+.say .st{max-width:var(--max);margin:0 auto;min-height:92vh;min-height:92svh;display:flex;flex-direction:column;justify-content:center}
 .say h2{font-weight:700;font-size:clamp(1.9rem,4.5vw,4rem);max-width:11.5em;line-height:1.04}
 .say p{margin-top:1.4rem;max-width:27em;font-size:1.25rem;color:var(--mist)}
 .say .st:last-child h2{color:var(--lime)}
@@ -237,7 +241,7 @@ html.nogl .hint,html:not(.js) .hint{display:none}
 </section>
 
 <style>
-.check{padding:clamp(72px,10vw,140px) var(--pad);min-height:100svh;display:flex;align-items:center}
+.check{padding:clamp(72px,10vw,140px) var(--pad);min-height:100vh;min-height:100svh;display:flex;align-items:center}
 .check .wrap{width:100%}.check .box{max-width:640px}
 .check .sub{margin:1.1rem 0 1.8rem;color:var(--mist);font-size:1.25rem}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
@@ -250,7 +254,7 @@ html.nogl .hint,html:not(.js) .hint{display:none}
 .check input:hover,.check input:focus{border-color:var(--lime)}.check input::placeholder{color:#7F9486}
 .check .row .btn{border-radius:14px;font-size:.9rem}
 .check small{display:block;margin-top:.8rem;font-size:.95rem;color:var(--soft)}.check small a{color:var(--lime)}
-@media (max-width:900px){.check{align-items:flex-end;padding-top:46svh}.check h2{text-shadow:0 2px 24px var(--stage)}}
+@media (max-width:900px){.check{align-items:flex-end;padding-top:46vh;padding-top:46svh}.check h2{text-shadow:0 2px 24px var(--stage)}}
 </style>
 <section class="check" id="check">
   <div class="wrap"><div class="box">
